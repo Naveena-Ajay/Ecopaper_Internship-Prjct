@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoPaper Store</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- LOGIN PAGE -->
+  <div class="login-container" id="loginPage">
+
+    <div class="login-box">
+      <h1>EcoPaper Store</h1>
+
+      <select id="role">
+        <option value="customer">Customer</option>
+        <option value="admin">Administrator</option>
+      </select>
+
+      <input type="text" id="username" placeholder="Enter Username">
+      <input type="password" id="password" placeholder="Enter Password">
+
+      <button onclick="login()">Sign In</button>
+
+      <p class="error" id="error"></p>
+    </div>
+
+  </div>
+
+  <!-- MAIN PAGE -->
+  <div class="main-page" id="mainPage">
+
+    <header>
+      <div class="logo">EcoPaper</div>
+
+      <nav>
+        <div class="cart-btn">
+          Cart: <span id="cartCount">0</span>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+          Logout
+        </button>
+      </nav>
+    </header>
+
+    <div id="adminBanner"></div>
+
+    <section class="hero">
+      <h2>Eco Friendly Paper Products</h2>
+    </section>
+
+    <section class="products" id="productContainer">
+    </section>
+
+    <footer>
+      © 2026 EcoPaper Store | Sustainable Packaging Solutions
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
